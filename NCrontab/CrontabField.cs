@@ -167,9 +167,9 @@ namespace NCrontab
             var maxValue = _impl.MaxValue;
 
             if (interval > maxValue)
-                return OnValueAboveMaxError(interval, errorSelector);
+                return OnValueAboveMaxError(interval);
             if (interval < minValue)
-                return OnValueBelowMinError(interval, errorSelector);
+                return OnValueBelowMinError(interval);
 
             if (start == end)
             {
